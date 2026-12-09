@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blog de Adam Gabriel Garcia de Souza</title>
+    <link>https://adamgabriel1.github.io/blog/</link>
+    <description>IaC, NixOS e DevOps na educação — posts fiéis ao PCCT do IFAM Campus Maués</description>
+    <language>pt-br</language>
+    <lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <atom:link href="https://adamgabriel1.github.io/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DevOps na educação: relato de um TCC técnico</title>
+      <link>https://adamgabriel1.github.io/blog/post.html?post=devops-na-educacao-relato-de-um-tcc</link>
+      <guid isPermaLink="false">devops-na-educacao-relato-de-um-tcc</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>O relato do PCCT do IFAM Campus Maués: como começou, o que adaptamos do template nixos-kde, o papel do Git e o que aprendemos aplicando DevOps em infraestrutura escolar. Este é o post que fecha o ciclo: o relato do nosso Projeto de Conclusão de Curso Técnico, **"Otimização do Gerenciamento de Ambientes de TI em Instituições de Ensino com NixOS e Nix Flakes"** (IFAM Campus Maués, 2025), de Adam Gabriel Garcia de Souza, João Eduardo dos Santos Monteiro e Samuel Kauã Pinheiro dos Santos, sob orientação do Prof. Dr. Yuri Freitas Assayag.
+
+## Como começou
+
+O problema e...</description>
+    </item>
+    <item>
+      <title>Estudo de caso: padronizando o laboratório do IFAM Campus Maués</title>
+      <link>https://adamgabriel1.github.io/blog/post.html?post=estudo-de-caso-laboratorio-ifam-maues</link>
+      <guid isPermaLink="false">estudo-de-caso-laboratorio-ifam-maues</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Como três alunos do Técnico em Informática Integrado mediram o provisionamento de cinco distribuições no laboratório do IFAM Campus Maués — e por que o NixOS terminou com redução de 85,7% no tempo. Este post conta, com números, como o nosso Projeto de Conclusão de Curso avaliou o NixOS contra quatro distribuições tradicionais no laboratório de informática do IFAM Campus Maués. O trabalho — **"Otimização do Gerenciamento de Ambientes de TI em Instituições de Ensino com NixOS e Nix Flakes"** — foi escrito por Adam Gabriel Garcia de Souza, João Eduardo dos Santos Monteiro e Samuel Kauã Pinheiro...</description>
+    </item>
+    <item>
+      <title>Rollback atômico e recuperação rápida</title>
+      <link>https://adamgabriel1.github.io/blog/post.html?post=rollback-atomico-e-recuperacao-rapida</link>
+      <guid isPermaLink="false">rollback-atomico-e-recuperacao-rapida</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Uma atualização quebra o laboratório na véspera de uma prova? No NixOS, voltar ao estado anterior leva 5–10 minutos, não 3+ horas. Explico gerações, rollback e as limitações honestas do paradigma. Imagine a cena: uma atualização de sistema quebra o ambiente de uma disciplina na véspera de uma avaliação prática. Em uma distribuição tradicional, a recuperação passa por diagnóstico, desinstalação, talvez reinstalação — o PCCT aponta **3+ horas** como tempo de recuperação de falhas no modelo tradicional. No NixOS, a mesma operação é um retorno a uma geração anterior do sistema: **5–10 minutos**...</description>
+    </item>
+    <item>
+      <title>Nix Flakes na prática: reprodutibilidade e versionamento</title>
+      <link>https://adamgabriel1.github.io/blog/post.html?post=nix-flakes-reprodutibilidade-e-versionamento</link>
+      <guid isPermaLink="false">nix-flakes-reprodutibilidade-e-versionamento</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Flakes fixam dependências por hash e transformam a configuração do sistema em algo versionável como um projeto de software. Mostro a estrutura usada no projeto-nix para 10 máquinas do laboratório. Se a configuração do NixOS é o código do sistema, os **Nix Flakes** são o que dá a esse código reprodutibilidade de projeto de software: entradas de dependência fixadas por hash, saídas explícitas e um arquivo de lock — `flake.lock` — que garante que dois clones do mesmo repositório produzem o mesmo sistema. A documentação conceitual está no [nix.dev](https://nix.dev/concepts/flakes.html), no [Nix...</description>
+    </item>
+    <item>
+      <title>NixOS: tratando o sistema operacional como código</title>
+      <link>https://adamgabriel1.github.io/blog/post.html?post=nixos-sistema-operacional-como-codigo</link>
+      <guid isPermaLink="false">nixos-sistema-operacional-como-codigo</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+      <description>No NixOS, pacotes, serviços e usuários são descritos em um único modelo declarativo. Mostro como funciona, por que gerações substituem reinstalações e como isso elimina o configuration drift. Na maioria das distribuições Linux, o estado do sistema é o resultado acumulado de decisões espalhadas: comandos executados em datas diferentes, arquivos editados à mão, PPAs adicionados e esquecidos. No **NixOS**, tudo isso é substituído por um único modelo declarativo: pacotes, serviços, usuários e configurações de rede são descritos em arquivos `.nix`, e o sistema é *construído* a partir dessa ...</description>
+    </item>
+    <item>
+      <title>O que é Infraestrutura como Código e por que importa na educação</title>
+      <link>https://adamgabriel1.github.io/blog/post.html?post=infraestrutura-como-codigo-na-educacao</link>
+      <guid isPermaLink="false">infraestrutura-como-codigo-na-educacao</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Gerenciar laboratórios com etapas manuais é lento e propenso a configuration drift. Explico o conceito de Infraestrutura como Código e os cinco benefícios que o PCCT identificou para instituições de ensino. Para quem administra laboratórios de informática, o cotidiano costuma ser uma sequência de etapas manuais: instalar o sistema, drivers, repositórios extras e os programas de cada disciplina, máquina por máquina. Cada reinstalação é uma chance de uma máquina ficar diferente das demais — o problema conhecido como *configuration drift*. **Infraestrutura como Código (IaC)** é a prática de descrever to...</description>
+    </item>
+  </channel>
+</rss>

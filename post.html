@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog de Adam Gabriel Garcia de Souza</title>
+  <meta name="description" content="Post do blog de Adam Gabriel sobre IaC, NixOS e DevOps na educação.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f5f7">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d0d0f">
+  <meta property="og:title" content="Blog de Adam Gabriel Garcia de Souza">
+  <meta property="og:description" content="Post sobre IaC, NixOS e DevOps na educação.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://adamgabriel1.github.io/blog/post.html">
+  <link rel="alternate" type="application/rss+xml" title="RSS do blog" href="feed.xml">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23007AFF'/%3E%3Ctext x='16' y='21' font-size='14' font-family='sans-serif' fill='white' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Evita flash de tema errado: aplica o tema salvo antes do primeiro paint */
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('tema-preferido'); } catch (e) {}
+      if (!theme) theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="logo" aria-hidden="true">B</span>Adam Gabriel — Blog</a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="feed.xml">RSS</a>
+        <a href="https://github.com/AdamGabriel1" rel="noopener">GitHub</a>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Ativar tema escuro">☾</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="content">
+    <article class="article" id="conteudo-post">
+      <noscript><p>Este post é renderizado no navegador. Ative o JavaScript ou abra o site por um servidor local (ex.: <code>python3 -m http.server</code>).</p></noscript>
+    </article>
+    <nav id="post-nav" class="container" aria-label="Navegação entre posts" style="display:none; margin-bottom: 48px;"></nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© 2025 Adam Gabriel Garcia de Souza · <a href="https://github.com/AdamGabriel1/blog" rel="noopener">código-fonte</a></span>
+      <span><a href="https://adamgabriel1.github.io/portfolio-completo/">Portfólio</a> · <a href="https://adamgabriel1.github.io/projeto-nix-showcase/">Pesquisa</a> · <a href="feed.xml">RSS</a></span>
+    </div>
+  </footer>
+
+  <script src="js/md.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

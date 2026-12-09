@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página não encontrada — Blog de Adam Gabriel</title>
+  <meta name="description" content="A página solicitada não existe no blog de Adam Gabriel Garcia de Souza.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f5f7">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d0d0f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23007AFF'/%3E%3Ctext x='16' y='21' font-size='14' font-family='sans-serif' fill='white' text-anchor='middle'%3E404%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('tema-preferido'); } catch (e) {}
+      if (!theme) theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="logo" aria-hidden="true">B</span>Adam Gabriel — Blog</a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="feed.xml">RSS</a>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Ativar tema escuro">☾</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="content">
+    <section class="hero">
+      <h1 style="font-size: clamp(3rem, 10vw, 5rem);">404</h1>
+      <p>Este post não existe — talvez o link tenha mudado. Volte para a <a href="index.html">listagem de posts</a> ou assine o <a href="feed.xml">feed RSS</a>.</p>
+      <p style="margin-top: 24px;"><a class="btn btn-primary" href="index.html">Ver todos os posts</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© 2025 Adam Gabriel Garcia de Souza · <a href="https://github.com/AdamGabriel1/blog" rel="noopener">código-fonte</a></span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
