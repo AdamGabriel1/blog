@@ -1,25 +1,29 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="light">
+<html lang="pt-BR" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Blog de Adam Gabriel Garcia de Souza — IaC, NixOS e DevOps na educação</title>
   <meta name="description" content="Posts sobre Infraestrutura como Código, NixOS e DevOps na educação, fiéis ao PCCT do IFAM Campus Maués (2025).">
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f5f7">
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d0d0f">
+  <meta name="theme-color" content="#0a0812">
   <meta property="og:title" content="Blog de Adam Gabriel Garcia de Souza">
   <meta property="og:description" content="Posts sobre Infraestrutura como Código, NixOS e DevOps na educação.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://adamgabriel1.github.io/blog/">
   <link rel="alternate" type="application/rss+xml" title="RSS do blog" href="feed.xml">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23007AFF'/%3E%3Ctext x='16' y='21' font-size='14' font-family='sans-serif' fill='white' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238b5cf6'/%3E%3Ctext x='16' y='21' font-size='14' font-family='monospace' fill='white' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/styles.css">
   <script>
     /* Evita flash de tema errado: aplica o tema salvo antes do primeiro paint */
     (function () {
       var theme = null;
       try { theme = localStorage.getItem('tema-preferido'); } catch (e) {}
-      if (!theme) theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      if (!theme) theme = 'dark';
       document.documentElement.setAttribute('data-theme', theme);
     })();
   </script>
