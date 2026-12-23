@@ -66,3 +66,26 @@ body {
 .hero h1 { text-transform: uppercase; letter-spacing: 0.1em; font-weight: 500; background: var(--gradient); -webkit-background-clip: text; background-clip: text; }
 .logo { background: var(--gradient); color: var(--on-accent); }
 .hero > * { margin-inline: auto; text-align: center; }
+
+/* detalhes frios: ardósia, gelo e cinza médio */
+:root, [data-theme="dark"] {
+  --bg: #090b0f; --bg-alt: #0e1116; --surface: rgba(148,170,200,0.06); --surface-solid: #141920;
+  --border: rgba(125,148,180,0.22); --text: #eef2f6; --muted: #969da8;
+  --electric: #6c84a3; --cyan: #b5e3ea; --cyan-text: #b5e3ea; --pink: #b5e3ea;
+  --electric-soft: rgba(108,132,163,0.18); --cyan-soft: rgba(181,227,234,0.12);
+  --gradient: linear-gradient(120deg, #f2fbfd, #b5e3ea 45%, #6c84a3);
+}
+.btn-ghost { border-color: var(--electric); }
+.btn-ghost:hover { border-color: var(--cyan); }
+.tl-tags li, .stack-list li { border: 1px solid var(--border); color: var(--cyan); }
+
+/* versão clara da paleta fria (precisa vir depois do bloco escuro) */
+[data-theme="light"] {
+  --bg: #f1f4f7; --bg-alt: #e7ecf1; --surface: rgba(60,85,115,0.05); --surface-solid: #ffffff;
+  --border: rgba(60,85,115,0.2); --text: #121922; --muted: #535c68;
+  --electric: #4f6786; --cyan: #1f6470; --cyan-text: #1f6470; --pink: #1f6470;
+  --electric-soft: rgba(79,103,134,0.12); --cyan-soft: rgba(31,100,112,0.1);
+  --gradient: linear-gradient(120deg, #121922, #3d5a7a 55%, #1f6470);
+}
+
+#contador-posts { display: block; width: 100%; text-align: center; }
